@@ -920,6 +920,68 @@ window.UX_COURSE = {
           references: ['Все ключевые первоисточники Модулей 01–10']
         }
       ]
+    },
+    {
+      id: 'm11-product-economics',
+      code: '11',
+      title: 'Продуктовая экономика, приоритизация и статистика экспериментов',
+      summary: 'Как принимать и защищать продуктовые решения на уровне Staff+: считать реальную юнит-экономику с учётом AI-инфры, резать раздутые ТЗ через Cost of Delay и находить статистические ловушки в A/B-тестах.',
+      lessons: [
+        {
+          id: '49-unit-economics-and-product-pnl',
+          number: '49',
+          title: 'Юнит-экономика и P&L продукта: LTV, CAC, маржинальность и цена фичи',
+          level: 'Staff+',
+          readTime: '35 мин',
+          summary: 'Когортный LTV, честный Paid CAC, период окупаемости, разница Gross Margin и Contribution Margin, влияние LLM-токенов на маржу фичи и перевод UX-инвестиций на язык P&L.',
+          topics: [
+            'Слои P&L: Revenue, COGS, Gross Margin, Contribution Margin и OpEx',
+            'Когортный LTV против наивной формулы ARPU / Churn',
+            'Paid CAC vs Blended CAC и риски кассового разрыва при долгом Payback',
+            'Как AI-токены и нагрузка на поддержку создают «убыточный рост»',
+            'Интерактивный калькулятор Unit Economics & Payback с пресетами бизнес-моделей',
+            'Защита UX- и инженерных инвестиций на языке финансового директора'
+          ],
+          practice: 'Рассчитайте юнит-экономику и переменные расходы одной фичи своего продукта, проверьте маржу power-юзеров и сформулируйте защитный кейс в строках P&L.',
+          references: ['David Skok — SaaS Metrics 2.0', 'a16z — The Economic Case for Generative AI', 'Bessemer Venture Partners — State of the Cloud', 'Dan McCarthy & Peter Fader — Customer-Based Corporate Valuation']
+        },
+        {
+          id: '50-prioritization-and-scope-cutting',
+          number: '50',
+          title: 'Приоритизация и резка скоупа: RICE vs Cost of Delay и MVP в 3× дешевле ТЗ',
+          level: 'Staff+',
+          readTime: '35 мин',
+          summary: 'Почему RICE ломается на субъективности, как считать Cost of Delay и CD3, чем вертикальный срез отличается от горизонтальных слоёв, One-way vs Two-way doors и конструктивный отказ лишнему скоупу.',
+          topics: [
+            'Почему скоринг RICE и ICE превращаются в театр формул без фактора времени',
+            'Cost of Delay, четыре профиля срочности и индекс CD3 / WSJF',
+            'Вертикальный срез против горизонтальных слоёв поставки',
+            'Симулятор резки скоупа: сжатие 3-месячного ТЗ до 2-недельного MVP',
+            'One-way vs Two-way doors (Type 1 / Type 2) в архитектуре и UX',
+            'Конструктивное «нет» через явный trade-off срока и упущенной выгоды'
+          ],
+          practice: 'Возьмите крупную 3-месячную задачу из бэклога, оцените Cost of Delay и сожмите её в 2-недельный вертикальный срез с явным списком Non-Goals.',
+          references: ['Donald G. Reinertsen — The Principles of Product Development Flow', 'Jeff Patton — User Story Mapping', 'Ryan Singer — Shape Up', 'Jeff Bezos — Amazon Shareholder Letters (Type 1 / Type 2)']
+        },
+        {
+          id: '51-ab-testing-statistical-traps',
+          number: '51',
+          title: 'Статистические ловушки экспериментов: peeking, SRM, MDE, CUPED и почему A/B-тесты врут',
+          level: 'Staff+',
+          readTime: '35 мин',
+          summary: 'Углублённое продолжение Урока 42: инфляция ошибки при подглядывании (peeking), диагностика Sample Ratio Mismatch (SRM), ошибка масштаба в недокормленных тестах, ускорение через CUPED и сетевые эффекты.',
+          topics: [
+            'Почему «зелёный» A/B-тест с p < 0.05 часто оказывается шумом или багом',
+            'Конвейер надёжного эксперимента: от pre-registration и SRM Gate до holdout',
+            'Снижение дисперсии и ускорение тестов через CUPED (предпериодные ковариаты)',
+            'Нарушение SUTVA, сетевые эффекты, кластерная и switchback-рандомизация',
+            'Калькулятор MDE, длительности, CUPED и реального риска α при peeking',
+            'Эффект новизны, эффект первичности и когда A/B-тест вообще бессмыслен'
+          ],
+          practice: 'Проведите аудит последнего A/B-эксперимента вашей команды по шести воротам качества: SRM, peeking, мощность/MDE, CUPED, единица сплита и эффект новизны.',
+          references: ['Ron Kohavi, Diane Tang & Ya Xu — Trustworthy Online Controlled Experiments', 'Alex Deng et al. — Improving the Sensitivity of Online Controlled Experiments (CUPED)', 'Aleksander Fabijan et al. — Diagnosing Sample Ratio Mismatch', 'Evan Miller — How Not To Run an A/B Test']
+        }
+      ]
     }
   ]
 };
